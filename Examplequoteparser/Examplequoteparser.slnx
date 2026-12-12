@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Examplequoteparser/Examplequoteparser.vcxproj" Id="c1529a13-a12c-4a61-8d6a-64755ca794bb" />
+</Solution>

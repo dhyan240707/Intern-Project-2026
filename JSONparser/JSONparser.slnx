@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="JSONparser/JSONparser.vcxproj" Id="82b46fd0-3d06-4d02-9967-b6ab33421d6a" />
+</Solution>
