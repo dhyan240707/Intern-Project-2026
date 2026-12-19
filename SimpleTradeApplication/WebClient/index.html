@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<!--
+  index.html  —  the STRUCTURE of the page (what is on the screen).
+  It replaces the console window of client.exe.
+  style.css gives it its look, app.js gives it its behaviour.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Live Market Viewer</title>
+  <link rel="stylesheet" href="style.css">   <!-- the look -->
+</head>
+<body>
+
+  <!-- ===== Block 1: Header and connection status ===== -->
+  <header>
+    <h1>Live Market Viewer</h1>
+    <p>Status: <span id="status" class="status disconnected">Disconnected</span></p>
+  </header>
+
+  <!-- ===== Block 2: Buttons (what client.cpp's file list used to do) ===== -->
+  <section class="controls">
+    <button id="tradeButton" disabled>Get Trade</button>
+    <button id="quoteButton" disabled>Get Quote</button>
+  </section>
+
+  <!-- ===== Block 3: Error message area (hidden until needed) ===== -->
+  <p id="errorBox" class="error" hidden></p>
+
+  <!-- ===== Block 4: The two result cards ===== -->
+  <main class="cards">
+
+    <!-- Trade card: filled by showTrade() in app.js -->
+    <section class="card">
+      <h2>Trade</h2>
+      <table>
+        <tr><th>Symbol</th>     <td id="trade-symbol">–</td></tr>
+        <tr><th>Price</th>      <td id="trade-price">–</td></tr>
+        <tr><th>Size</th>       <td id="trade-size">–</td></tr>
+        <tr><th>Exchange</th>   <td id="trade-exchange">–</td></tr>
+        <tr><th>Trade ID</th>   <td id="trade-id">–</td></tr>
+        <tr><th>Time</th>       <td id="trade-time">–</td></tr>
+        <tr><th>Tape</th>       <td id="trade-tape">–</td></tr>
+        <tr><th>Conditions</th> <td id="trade-conditions">–</td></tr>
+      </table>
+    </section>
+
+    <!-- Quote card: filled by showQuote() in app.js -->
+    <section class="card">
+      <h2>Quote</h2>
+      <table>
+        <tr><th>Symbol</th>     <td id="quote-symbol">–</td></tr>
+        <tr><th>Bid</th>        <td id="quote-bid">–</td></tr>
+        <tr><th>Ask</th>        <td id="quote-ask">–</td></tr>
+        <tr><th>Spread</th>     <td id="quote-spread" class="highlight">–</td></tr>
+        <tr><th>Time</th>       <td id="quote-time">–</td></tr>
+        <tr><th>Tape</th>       <td id="quote-tape">–</td></tr>
+        <tr><th>Conditions</th> <td id="quote-conditions">–</td></tr>
+      </table>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>   <!-- the behaviour (loaded last) -->
+</body>
+</html>

@@ -1,0 +1,58 @@
+/* style.css  —  the LOOK of the page (colours, sizes, spacing). */
+
+/* Whole page */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f4f6f8;
+  color: #1f2933;
+  margin: 0;
+  padding: 24px;
+}
+
+h1 { margin: 0 0 4px; font-size: 26px; }
+h2 { margin: 0 0 12px; font-size: 18px; }
+
+/* Connection status label */
+.status         { font-weight: bold; padding: 2px 8px; border-radius: 4px; }
+.connected      { background: #d1fae5; color: #065f46; }   /* green */
+.disconnected   { background: #fee2e2; color: #991b1b; }   /* red */
+
+/* Buttons */
+.controls { margin: 16px 0; }
+button {
+  font-size: 15px;
+  padding: 8px 18px;
+  margin-right: 8px;
+  border: none;
+  border-radius: 6px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+button:hover    { background: #1d4ed8; }
+button:disabled { background: #9ca3af; cursor: not-allowed; }
+
+/* Error message */
+.error {
+  background: #fee2e2;
+  color: #991b1b;
+  padding: 10px 14px;
+  border-radius: 6px;
+}
+
+/* The two cards side by side (they stack on a narrow screen) */
+.cards { display: flex; gap: 20px; flex-wrap: wrap; }
+.card {
+  background: white;
+  border-radius: 10px;
+  padding: 18px 22px;
+  min-width: 300px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Tables inside the cards */
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; padding: 6px 10px; border-bottom: 1px solid #e5e7eb; }
+th { color: #6b7280; font-weight: normal; width: 40%; }
+td { font-weight: 600; }
+.highlight { color: #2563eb; }
